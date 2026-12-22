@@ -1,0 +1,28 @@
+# GROMACS binary and trajectory outputs
+*.xtc
+*.trr
+*.tpr
+*.edr
+*.cpt
+*.gro
+
+# Backups and temporary files
+*~
+*.bak
+*.tmp
+#*
+.#*
+
+# Large or generated run directories
+trajectories/
+checkpoints/
+charmm*.ff/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local reports may contain machine-specific paths
+docs/*.docx

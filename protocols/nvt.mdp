@@ -1,0 +1,25 @@
+; SimLab-built system: NVT from the completed Week 3 em.gro
+; Original SimLab 100 ps protocol; energy and log output every 1 ps.
+integrator = md
+dt = 0.002
+nsteps = 50000
+continuation = no
+constraints = h-bonds
+constraint_algorithm = lincs
+cutoff-scheme = Verlet
+nstlist = 20
+coulombtype = PME
+rcoulomb = 1.2
+rvdw = 1.2
+tcoupl = V-rescale
+tc-grps = System
+tau_t = 1.0
+ref_t = 300
+pcoupl = no
+gen_vel = yes
+gen_temp = 300
+gen_seed = -1
+pbc = xyz
+nstxout-compressed = 5000
+nstenergy = 500
+nstlog = 500

@@ -1,0 +1,29 @@
+; SimLab-built system: NPT after completed NVT
+; Derived from the SimLab NPT production template, shortened to 200 ps.
+; Original temperature, pressure, coupling, constraints and nonbonded settings retained.
+; Energy and log output every 1 ps.
+integrator = md
+dt = 0.002
+nsteps = 100000
+continuation = yes
+constraints = h-bonds
+constraint_algorithm = lincs
+cutoff-scheme = Verlet
+nstlist = 20
+coulombtype = PME
+rcoulomb = 1.2
+rvdw = 1.2
+tcoupl = V-rescale
+tc-grps = System
+tau_t = 1.0
+ref_t = 300
+pcoupl = C-rescale
+pcoupltype = isotropic
+tau_p = 5.0
+ref_p = 1.0
+compressibility = 4.5e-5
+pbc = xyz
+gen_vel = no
+nstxout-compressed = 5000
+nstenergy = 500
+nstlog = 500

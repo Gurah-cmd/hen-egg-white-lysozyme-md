@@ -1,0 +1,15 @@
+integrator = steep
+define = -DFLEXIBLE
+emtol = 1000.0
+emstep = 0.01
+nsteps = 5000
+nstlist = 20
+cutoff-scheme = Verlet
+coulombtype = PME
+rcoulomb = 1.2
+rvdw = 1.2
+pbc = xyz
+
+; Record the energy and log frequently for the convergence exercise.
+nstenergy = 1
+nstlog = 1
